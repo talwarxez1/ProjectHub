@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Vibhor Talwar",
+      "email": "vibhor@example.com",
+      "password": "LetMeIn1234",
+      "role": "Manager"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "role": "User"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Complete overhaul of company website with modern UI/UX principles",
+      "status": "Active",
+      "manager": "Vibhor Talwar",
+      "createdAt": "2024-01-15",
+      "budget": 50000,
+      "team": [
+        "Alice Johnson",
+        "Bob Smith",
+        "Charlie Davis"
+      ],
+      "priority": "High",
+      "deadline": "2024-06-30"
+    },
+    {
+      "id": 2,
+      "name": "Mobile App Development",
+      "description": "Native iOS and Android app for customer engagement",
+      "status": "Active",
+      "manager": "Sarah Johnson",
+      "createdAt": "2024-02-01",
+      "budget": 120000,
+      "team": [
+        "David Lee",
+        "Emma Wilson"
+      ],
+      "priority": "Critical",
+      "deadline": "2024-08-15"
+    },
+    {
+      "id": 3,
+      "name": "Database Migration",
+      "description": "Migrate from MySQL to PostgreSQL for better performance",
+      "status": "Pending",
+      "manager": "Mike Chen",
+      "createdAt": "2023-12-10",
+      "budget": 30000,
+      "team": [
+        "Frank Miller",
+        "Grace Taylor"
+      ],
+      "priority": "Medium",
+      "deadline": "2024-03-01"
+    },
+    {
+      "id": 4,
+      "name": "API Integration",
+      "description": "Integrate third-party payment and analytics APIs",
+      "status": "Active",
+      "manager": "Vibhor Talwar",
+      "createdAt": "2024-02-15",
+      "budget": 40000,
+      "team": [
+        "Henry Brown",
+        "Ivy Martinez"
+      ],
+      "priority": "High",
+      "deadline": "2024-05-20"
+    },
+    {
+      "id": 5,
+      "name": "Security Audit",
+      "description": "Comprehensive security review and penetration testing",
+      "status": "Active",
+      "manager": "Lisa Brown",
+      "createdAt": "2024-03-01",
+      "budget": 25000,
+      "team": [
+        "Jack Anderson",
+        "Kelly White"
+      ],
+      "priority": "Critical",
+      "deadline": "2024-04-15"
+    },
+    {
+      "id": 6,
+      "name": "Legacy System Modernization",
+      "description": "Update old monolithic app to microservices architecture",
+      "status": "Archived",
+      "manager": "Tom Wilson",
+      "createdAt": "2023-10-05",
+      "budget": 200000,
+      "team": [
+        "Liam Garcia",
+        "Mia Rodriguez",
+        "Noah Martinez"
+      ],
+      "priority": "Low",
+      "deadline": "2023-12-31"
+    },
+    {
+      "id": 7,
+      "name": "Cloud Infrastructure Setup",
+      "description": "Move all services to AWS with auto-scaling capabilities",
+      "status": "Active",
+      "manager": "Emma Davis",
+      "createdAt": "2024-01-20",
+      "budget": 75000,
+      "team": [
+        "Olivia Lopez",
+        "Peter Gonzalez"
+      ],
+      "priority": "High",
+      "deadline": "2024-07-01"
+    },
+    {
+      "id": 8,
+      "name": "Customer Portal",
+      "description": "Self-service portal for customer account management",
+      "status": "Pending",
+      "manager": "Vibhor Talwar",
+      "createdAt": "2024-02-20",
+      "budget": 60000,
+      "team": [
+        "Quinn Perez",
+        "Rachel Sanchez"
+      ],
+      "priority": "Medium",
+      "deadline": "2024-09-01"
+    },
+    {
+      "id": 9,
+      "name": "Data Analytics Dashboard",
+      "description": "Real-time business intelligence dashboard with ML insights",
+      "status": "Active",
+      "manager": "Alex Turner",
+      "createdAt": "2024-01-10",
+      "budget": 45000,
+      "team": [
+        "Sam Rivera",
+        "Tina Torres"
+      ],
+      "priority": "High",
+      "deadline": "2024-06-15"
+    },
+    {
+      "id": 10,
+      "name": "Documentation Overhaul",
+      "description": "Rewrite all technical and user documentation",
+      "status": "Completed",
+      "manager": "Nina Patel",
+      "createdAt": "2023-11-15",
+      "budget": 15000,
+      "team": [
+        "Uma Sharma",
+        "Victor Kumar"
+      ],
+      "priority": "Low",
+      "deadline": "2024-01-31"
+    },
+    {
+      "id": 11,
+      "name": "AI Chatbot Implementation",
+      "description": "ML-powered customer support chatbot with NLP",
+      "status": "Pending",
+      "manager": "Raj Malhotra",
+      "createdAt": "2024-03-05",
+      "budget": 90000,
+      "team": [
+        "Wendy Chen",
+        "Xavier Wu"
+      ],
+      "priority": "Critical",
+      "deadline": "2024-10-01"
+    },
+    {
+      "id": 12,
+      "name": "Performance Optimization",
+      "description": "Reduce page load times by 50% across entire platform",
+      "status": "Active",
+      "manager": "Vibhor Kumar",
+      "createdAt": "2024-02-10",
+      "budget": 35000,
+      "team": [
+        "Yara Kim",
+        "Zack Patel"
+      ],
+      "priority": "High",
+      "deadline": "2024-05-01"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "project-management-api",
+  "version": "1.0.0",
+  "description": "Mock API server for Project Management App",
+  "main": "Server.js",
+  "scripts": {
+    "start": "node Server.js",
+    "dev": "node Server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
+
